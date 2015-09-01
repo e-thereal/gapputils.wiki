@@ -6,9 +6,11 @@ Grapevine is a graphical interface for modelling workflows. If you are looking f
 
 ``snapshot1.png``
 
-grapevine consists of several subregions. The region which has grid in it is workflow, which is where you should put all modules that you need to achieve some function. The region below workflow is logbook and globel properties. Logbook is where the messages are displayed, all these messages are defined in modules to tell you some information about running modules. Except normal processing messages, you could also see some warning or error messages in it, which mentions you there is something that is not in its normal way. 
+grapevine consists of several subregions. The region which has grid in it is ``Workflow``, which is where you should put all modules that you need to achieve some function. The region below ``Workflow`` is ``Logbook`` and ``Globel Properties``. ``Logbook`` is where the messages are displayed, all these messages are defined in modules to tell you some information about running modules. Except normal processing messages, you could also see some warning or error messages in it, which mentions you there is something that is not in its normal way. 
 
-Global properties display some global variables in grapevine. These variables are usually in modules and will become global ones only if you specify them to be global.
+``Global Properties`` displays some global variables in grapevine. These variables are usually in modules and will become global ones only if you specify them to be global. You will see there are some items in ``Global Properties`` region, like ``Property Connections``, ``Type``, ``Module`` and ``Node UUID``. ``Property Connections`` tell you what the names of your global variables are and what variables in modules are connected to these global ones. 
+
+The subregions on the left side of the software are ``Modules``/``Snippets`` and ``Property Grid``. ``Modules`` 
 
 
 
