@@ -16,5 +16,6 @@ The subregions on the left side of the software are ``Modules``/``Snippets`` and
 
 ``Property Grid`` is a powerful feature of grapevine. Here you could check all attributes that are specified in the module that you select. You could change the name of the module, input parameters for running it and so on.
 
+##Operations for building and running a simple workflow
 
 
