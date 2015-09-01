@@ -23,7 +23,7 @@ The subregions on the left side of the software are ``Modules``/``Snippets`` and
 
 ## Operations for building and running a simple workflow
 
-### Draw a module from ``Modules``
+### Create a module on ``Workflow``
 
 What you need to do to create a new module on ``Workflow`` is to select one item from the list shown on ``Modules`` and keep pressing left key of mouse to draw it till it reaches area of ``Workflow``.
 
