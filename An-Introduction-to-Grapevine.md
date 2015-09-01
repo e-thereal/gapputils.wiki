@@ -21,6 +21,13 @@ The subregions on the left side of the software are ``Modules``/``Snippets`` and
 
 ``Property Grid`` is a powerful feature of grapevine. Here you could check all attributes that are specified in the module that you select. You could change the name of the module, input parameters for running it and so on.
 
-##Operations for building and running a simple workflow
+## Operations for building and running a simple workflow
 
+### Draw a module from ``Modules``
+
+What you need to do to create a new module on ``Workflow`` is to select one item from the list shown on ``Modules`` and keep pressing left key of mouse to draw it till it reaches area of ``Workflow``.
+
+``snapshot5.png``
+``snapshot6.png``
+  
 
