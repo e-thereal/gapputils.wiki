@@ -10,9 +10,14 @@ grapevine consists of several subregions. The region which has grid in it is ``W
 
 ``Global Properties`` displays some global variables in grapevine. These variables are usually in modules and will become global ones only if you specify them to be global. You will see there are some items in ``Global Properties`` region, like ``Property Connections``, ``Type``, ``Module`` and ``Node UUID``. ``Property Connections`` tells you what the names of your global variables are and what variables in modules are connected to these global ones. 
 
+``snapshot2.png``
+``snapshot3.png``
+
 The subregions on the left side of the software are ``Modules``/``Snippets`` and ``Property Grid``. ``Modules``. ``Modules`` is a list of defalt modules and modules that you have loaded by yourself. The modules are organized based on namespace and you could find them by clicking these namespace items. What's more, grapevine also provides a text searching way to search modules by typing the name of the module that you want. You could see for now the default loaded modules are in ``interfaces`` and in its subnamespaces. If you want to load more libraries, just click ``File -> Load Library``, which could be found on the leftup of grapevine.
 
 ``Snippets`` is actually used for saving one specific combination of small modules to a single item so that you don't have to draw these small modules and connect them all the time. You could save combinations of modules as snippets by clicking ``Edit -> Create Workflow Snipped``.
+
+``snapshot4.png``
 
 ``Property Grid`` is a powerful feature of grapevine. Here you could check all attributes that are specified in the module that you select. You could change the name of the module, input parameters for running it and so on.
 
