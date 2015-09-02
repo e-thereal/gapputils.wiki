@@ -36,5 +36,14 @@ What you need to do to create a new module on ``Workflow`` is to select one item
 
 Here we create a simple workflow to do picture display task. The ``Reader`` module is used for loading data of ``tensor`` type from file that we saved before. The ``T2I`` module is used for converting tensor type data to ``Image3d`` type data and the ``Viewer`` module is used for displaying pictures. 
 
-How to connect them? It's very easy to do. Every edge should link one output port and one input port, whose attribute are defined in module implementation. But of course, you cannot link output and input in a single module ;). 
+``snapshot8.png``
+``snapshot9.png``
+
+How to connect them? It's very easy to do. Every edge should link one output port and one input port, whose attribute are defined in module implementation. But of course, you cannot link output and input in a single module ;). Just select one port, press left key of mouse constantly and draw the edge to where the port that you want to link is. All you need to do is what I mentioned above in order to achieve it.
+
+### Update modules
+
+There's only one step left before we could complete a workflow. Updating modules is used for allocating memory to modules and running methods implemented in them. There are two ways of updating. The first one is selecting the modules that you want to update, and then clicking ``Run -> Update`` or press ``F5``. By the way, you just need to consider which module you really want to update and select it. Then grapevine will help you update all modules which the selected module depends on for you automatically.  
+
+   
 
