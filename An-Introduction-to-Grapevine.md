@@ -56,7 +56,8 @@ This step is greatly depended on what the function of your workflow is. Like the
 ``snapshot11.png``
 ``snapshot12.png``
 
+### Save and open workflow that you built
 
-
+In ``File`` list, you could see ``Open`` ``Save`` and ``Save as``. ``Open`` is used for loading a new workflow to grapevine. Before doing that, do remember to save the current workflow that you are working on. ``Save`` is used for saving the current workflow to ``.xml`` file. The ``.xml`` file records all the information in a workflow, like what libraries you have loaded, what modules you have created and what pairs of port you have linked. But everytime you open a workflow, you need to update it again to get the running results you want.
   
 
