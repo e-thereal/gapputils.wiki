@@ -30,4 +30,11 @@ What you need to do to create a new module on ``Workflow`` is to select one item
 ``snapshot5.png``
 ``snapshot6.png``
   
+### Connect modules together
+
+``snapshot7.png``
+
+Here we create a simple workflow to do picture display task. The ``Reader`` module is used for loading data of ``tensor`` type from file that we saved before. The ``T2I`` module is used for converting tensor type data to ``Image3d`` type data and the ``Viewer`` module is used for displaying pictures. 
+
+How to connect them? It's very easy to do. Every edge should link one output port and one input port, whose attribute are defined in module implementation. But of course, you cannot link output and input in a single module ;). 
 
