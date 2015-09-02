@@ -62,14 +62,14 @@ This step is greatly depended on what the function of your workflow is. Like the
 ``snapshot12.png``
 
 
-### Save and open workflow that you built
+### Save and open workflow
 
 In ``File`` list, you could see ``Open`` ``Save`` and ``Save as``. ``Open`` is used for loading a new workflow to grapevine. Before doing that, do remember to save the current workflow that you are working on. ``Save`` is used for saving the current workflow to ``.xml`` file. The ``.xml`` file records all the information in a workflow, like what libraries you have loaded, what modules you have created and what pairs of port you have linked. But everytime you open a workflow, you need to update it again to get the running results you want. ``Save as`` is used for saveing workflow to a ``.xml`` file with a specified name instead of using the default name which you could check on the top of grapevine.
 
 ``snapshot14.png``
 ``snapshot13.png``
 
-
+There have been plenty of existed modules for grapevine, which you could find the source code in ``e-thereal/gapputils``. To compile these modules, you need to build a shared library project. If all settings are correct, I'm sure you will compile them successfully. Now it's your time to perform your own magic in grapevine. Wish you good luck! 
 
   
 
