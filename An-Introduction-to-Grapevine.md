@@ -45,5 +45,9 @@ How to connect them? It's very easy to do. Every edge should link one output por
 
 There's only one step left before we could complete a workflow. Updating modules is used for allocating memory to modules and running methods implemented in them. There are two ways of updating. The first one is selecting the modules that you want to update, and then clicking ``Run -> Update`` or press ``F5``. By the way, you just need to consider which module you really want to update and select it. Then grapevine will help you update all modules which the selected module depends on for you automatically.  
 
-   
+``snapshot10.png``
+
+Especially when you update some modules that need much time, the progress displayed on modules will help you figure out how much time does the module need to complete updating. The green module means updating complete and red one means not starting to update yet and module which has both green and red color is actually telling you what percent of update it has completed. 
+
+  
 
