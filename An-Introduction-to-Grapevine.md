@@ -47,7 +47,16 @@ There's only one step left before we could complete a workflow. Updating modules
 
 ``snapshot10.png``
 
-Especially when you update some modules that need much time, the progress displayed on modules will help you figure out how much time does the module need to complete updating. The green module means updating complete and red one means not starting to update yet and module which has both green and red color is actually telling you what percent of update it has completed. 
+Especially when you update some modules that need much time, the progress displayed on modules will help you figure out how much time does the module need to complete updating. The green module means updating complete and red one means not starting to update yet and module which has both green and red color actually tells you what percent of update it has completed. 
+
+### Check running results of workflow
+
+This step is greatly depended on what the function of your workflow is. Like the simple workflow we showed above is used for displaying images. So what we need to do is double-click ``Viewer`` module and check help documentation on it. After finishing reading, just press white space to hide documentation and display the image. 
+
+``snapshot11.png``
+``snapshot12.png``
+
+
 
   
 
